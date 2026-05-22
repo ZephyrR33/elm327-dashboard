@@ -21,10 +21,10 @@ void setup() {
   display.setTextColor(SSD1306_WHITE);
 
   display.setCursor(10, 10);
-  display.println("FORD");
+  display.println("Test");
 
   display.setCursor(10, 35);
-  display.println("OBD");
+  display.println("Oled");
 
   display.display();
 }
